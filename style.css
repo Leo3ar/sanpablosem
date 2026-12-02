@@ -1,0 +1,178 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #14213d;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #fca311;
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #fca311;
+}
+
+/* Home Section */
+.home {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 10%;
+    background-color: #e5e5e5;
+}
+
+.home-content h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.home-content h1 span {
+    color: #fca311;
+}
+
+.home-content h2 {
+    margin-bottom: 15px;
+    color: #14213d;
+}
+
+.home-content p {
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: auto;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    background-color: #14213d;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #fca311;
+    color: #14213d;
+}
+
+/* About Section */
+.about {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: white;
+}
+
+.about h1,
+.skills h1,
+.contact h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #14213d;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* Skills Section */
+.skills {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: #e5e5e5;
+}
+
+.skill-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.skill-box {
+    background-color: white;
+    padding: 30px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.skill-box h2 {
+    color: #fca311;
+    margin-bottom: 10px;
+}
+
+/* Contact Section */
+.contact {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: white;
+}
+
+.contact p {
+    margin: 10px;
+    font-size: 17px;
+}
+
+/* Footer */
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .home-content h1 {
+        font-size: 30px;
+    }
+
+    .skill-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
